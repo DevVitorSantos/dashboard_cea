@@ -226,6 +226,213 @@
             opacity: 0.9;
         }
         
+        /* Estilos para novas seções */
+        .advanced-analytics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .analytics-card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 25px;
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+        }
+        
+        .analytics-card h3 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .opportunity-item {
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 12px;
+            border-left: 5px solid;
+        }
+        
+        .opportunity-item.high {
+            background: #fff2f2;
+            border-color: #ff4757;
+        }
+        
+        .opportunity-item.medium {
+            background: #fff9e6;
+            border-color: #ffa502;
+        }
+        
+        .opportunity-item.watch {
+            background: #f0f8ff;
+            border-color: #3742fa;
+        }
+        
+        .opportunity-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .opportunity-terms {
+            color: #666;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .opportunity-action {
+            font-size: 0.85rem;
+            color: #333;
+            font-style: italic;
+        }
+        
+        .audience-segments .segment {
+            padding: 15px;
+            margin: 15px 0;
+            background: #f8f9ff;
+            border-radius: 10px;
+        }
+        
+        .segment h4 {
+            color: #4c63d2;
+            margin-bottom: 10px;
+        }
+        
+        .segment-trends, .segment-platforms {
+            font-size: 0.9rem;
+            color: #666;
+            margin: 5px 0;
+        }
+        
+        .competitors-section, .seasonality-section, .actions-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 25px;
+            border-radius: 20px;
+            margin: 30px 0;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+        }
+        
+        .competitors-section h3, .seasonality-section h3, .actions-section h3 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+        
+        .competitors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .competitor-card {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 12px;
+        }
+        
+        .competitor-item, .niche-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .competitor-score {
+            color: #666;
+            font-size: 0.85rem;
+        }
+        
+        .niche-item {
+            color: #27ae60;
+            font-weight: 500;
+        }
+        
+        .season-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .season-card {
+            padding: 20px;
+            border-radius: 12px;
+            color: white;
+        }
+        
+        .season-card.spring {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+        }
+        
+        .season-card.autumn {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+        
+        .trend-prediction {
+            padding: 8px 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .trend-prediction.rising {
+            background: rgba(39, 174, 96, 0.2);
+            color: #27ae60;
+        }
+        
+        .trend-prediction.stable {
+            background: rgba(243, 156, 18, 0.2);
+            color: #f39c12;
+        }
+        
+        .trend-prediction.declining {
+            background: rgba(231, 76, 60, 0.2);
+            color: #e74c3c;
+        }
+        
+        .actions-timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        
+        .action-week {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 12px;
+            border-top: 4px solid #4c63d2;
+        }
+        
+        .action-week h4 {
+            color: #4c63d2;
+            margin-bottom: 15px;
+        }
+        
+        .action-week ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .action-week li {
+            padding: 8px 0;
+            color: #333;
+            font-size: 0.9rem;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .action-week li:before {
+            content: "✓ ";
+            color: #27ae60;
+            font-weight: bold;
+        }
+        
         @media (max-width: 768px) {
             .category-grid {
                 grid-template-columns: 1fr;
@@ -238,6 +445,10 @@
             
             .filter-group {
                 justify-content: space-between;
+            }
+            
+            .advanced-analytics, .competitors-grid, .season-grid, .actions-timeline {
+                grid-template-columns: 1fr;
             }
         }
     </style>
@@ -619,6 +830,165 @@
                             <span class="trend-change trend-up">↗ +15%</span>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Análise Avançada -->
+        <div class="advanced-analytics">
+            <div class="analytics-card">
+                <h3>📈 Análise de Oportunidades</h3>
+                <div class="opportunity-list">
+                    <div class="opportunity-item high">
+                        <div class="opportunity-header">
+                            <span class="opportunity-title">🔥 Alta Prioridade</span>
+                            <span class="opportunity-score">Score: 95+</span>
+                        </div>
+                        <div class="opportunity-terms">Calça Aladdin, Vestido Slip Dress, Cropped Mesh</div>
+                        <div class="opportunity-action">Recomendação: Criar landing pages específicas e campanhas focadas</div>
+                    </div>
+                    
+                    <div class="opportunity-item medium">
+                        <div class="opportunity-header">
+                            <span class="opportunity-title">⚡ Média Prioridade</span>
+                            <span class="opportunity-score">Score: 70-94</span>
+                        </div>
+                        <div class="opportunity-terms">Wide Leg Vintage, Baby Tee, Maxi Dress Boho</div>
+                        <div class="opportunity-action">Recomendação: Otimizar SEO e incluir em campanhas existentes</div>
+                    </div>
+                    
+                    <div class="opportunity-item watch">
+                        <div class="opportunity-header">
+                            <span class="opportunity-title">👁️ Monitorar</span>
+                            <span class="opportunity-score">Score: 50-69</span>
+                        </div>
+                        <div class="opportunity-terms">Calça Cigarrete, Tank Top Ribbed, A-line Retro</div>
+                        <div class="opportunity-action">Recomendação: Acompanhar evolução e preparar conteúdo</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="analytics-card">
+                <h3>🎯 Segmentação por Público</h3>
+                <div class="audience-segments">
+                    <div class="segment">
+                        <h4>Gen Z (18-24 anos)</h4>
+                        <div class="segment-trends">Y2K, Cargo, Mesh, Cut Out, Paete Disco</div>
+                        <div class="segment-platforms">TikTok, Instagram Reels</div>
+                    </div>
+                    
+                    <div class="segment">
+                        <h4>Millennials (25-35 anos)</h4>
+                        <div class="segment-trends">Slip Dress, Wide Leg, Oversized Blazer, Mom Jeans</div>
+                        <div class="segment-platforms">Instagram, Pinterest</div>
+                    </div>
+                    
+                    <div class="segment">
+                        <h4>Gen X (36-45 anos)</h4>
+                        <div class="segment-trends">Wrap Dress, Straight Leg, Cardigan, A-line</div>
+                        <div class="segment-platforms">Facebook, Google Search</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Competidores -->
+        <div class="competitors-section">
+            <h3>🏆 Análise de Competidores</h3>
+            <div class="competitors-grid">
+                <div class="competitor-card">
+                    <h4>Principais Players</h4>
+                    <div class="competitor-list">
+                        <div class="competitor-item">
+                            <span>ZARA</span>
+                            <span class="competitor-score">Forte em: Y2K, Cut Out</span>
+                        </div>
+                        <div class="competitor-item">
+                            <span>SHEIN</span>
+                            <span class="competitor-score">Forte em: Crop, Mesh, Cargo</span>
+                        </div>
+                        <div class="competitor-item">
+                            <span>FARM</span>
+                            <span class="competitor-score">Forte em: Boho, Vintage</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="competitor-card">
+                    <h4>Oportunidades de Nicho</h4>
+                    <div class="niche-list">
+                        <div class="niche-item">Calça Aladdin Premium (+45% crescimento)</div>
+                        <div class="niche-item">Vestido Patchwork Artesanal (+35%)</div>
+                        <div class="niche-item">Blazer Oversized Sustentável (+25%)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sazonalidade -->
+        <div class="seasonality-section">
+            <h3>🌟 Previsão Sazonal</h3>
+            <div class="season-grid">
+                <div class="season-card spring">
+                    <h4>🌸 Primavera/Verão</h4>
+                    <div class="season-trends">
+                        <div class="trend-prediction rising">Mesh Dress ↗ +60%</div>
+                        <div class="trend-prediction rising">Top Bandeau ↗ +45%</div>
+                        <div class="trend-prediction rising">Slip Dress ↗ +40%</div>
+                        <div class="trend-prediction stable">Cropped → Estável</div>
+                    </div>
+                </div>
+                
+                <div class="season-card autumn">
+                    <h4>🍂 Outono/Inverno</h4>
+                    <div class="season-trends">
+                        <div class="trend-prediction rising">Cardigan Oversized ↗ +35%</div>
+                        <div class="trend-prediction rising">Blazer Vintage ↗ +30%</div>
+                        <div class="trend-prediction rising">Wide Leg Jeans ↗ +25%</div>
+                        <div class="trend-prediction declining">Tank Top ↘ -20%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Ações Recomendadas -->
+        <div class="actions-section">
+            <h3>📋 Plano de Ação - Próximos 30 Dias</h3>
+            <div class="actions-timeline">
+                <div class="action-week">
+                    <h4>Semana 1</h4>
+                    <ul>
+                        <li>Criar landing page para "Calça Aladdin"</li>
+                        <li>Otimizar títulos de produtos com termos Y2K</li>
+                        <li>Produzir conteúdo TikTok sobre tendências mesh</li>
+                    </ul>
+                </div>
+                
+                <div class="action-week">
+                    <h4>Semana 2</h4>
+                    <ul>
+                        <li>Lançar campanha Google Ads para "Slip Dress"</li>
+                        <li>Atualizar descrições com "Oversized" e "Vintage"</li>
+                        <li>Criar coleção "Y2K Revival"</li>
+                    </ul>
+                </div>
+                
+                <div class="action-week">
+                    <h4>Semana 3</h4>
+                    <ul>
+                        <li>Expandir linha Wide Leg com novos modelos</li>
+                        <li>Colaborar com influencers Gen Z</li>
+                        <li>Testar anúncios para termos emergentes</li>
+                    </ul>
+                </div>
+                
+                <div class="action-week">
+                    <h4>Semana 4</h4>
+                    <ul>
+                        <li>Análise de performance dos novos termos</li>
+                        <li>Preparar estratégia para próximo mês</li>
+                        <li>Ajustar estoque baseado em tendências</li>
+                    </ul>
                 </div>
             </div>
         </div>
